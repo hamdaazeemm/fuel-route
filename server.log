@@ -1,0 +1,5 @@
+nohup: ignoring input
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+[17/Jun/2026 20:16:16] "POST /api/route/ HTTP/1.1" 200 458466
+[17/Jun/2026 20:43:07] "POST /api/route/ HTTP/1.1" 200 458466
